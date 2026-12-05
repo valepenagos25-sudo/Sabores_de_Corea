@@ -1,0 +1,279 @@
+
+<!DOCTYPE html>
+<!-- Indica que estamos usando HTML5 -->
+
+<html lang="es">
+
+<head>
+    <!-- Informacion de la pagina -->
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Platos tradicionales - Sabores de Corea</title>
+
+    <!-- Conecta esta pagina con nuestro archivo CSS -->
+    <link rel="stylesheet" href="../css/estilos.css">
+</head>
+
+<body>
+
+    <!-- Enlace de accesibilidad -->
+    <a class="skip-link" href="#contenido">
+        Saltar al contenido principal
+    </a>
+
+
+    <!-- Encabezado -->
+
+    <header>
+  <div class="navbar">
+    <div class="logo">Sabores de Corea</div>
+    <nav aria-label="Navegación principal">
+      <ul>
+        <li><a href="../index.html">Inicio</a></li>
+        <li class="dropdown">
+          <button class="dropdown-toggle" type="button" aria-expanded="false" aria-controls="explore-menu">Explorar <span aria-hidden="true">▾</span></button>
+          <ul class="dropdown-menu" id="explore-menu">
+            <li><a href="platos.html">Platos tradicionales</a></li>
+            <li><a href="regiones.html">Sabores y regiones</a></li>
+          </ul>
+        </li>
+        <li class="language language-switch"><a href="../Paginas/platos.html" aria-current="page" lang="es" aria-label="Ver en español">ES</a><span aria-hidden="true">|</span><a href="../Paginas/platos-en.html"  lang="en" aria-label="View in English">EN</a></li>
+      <li class="theme-control"><button class="theme-toggle" type="button" aria-pressed="false">◐ <span>Modo claro u oscuro</span></button></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+
+    <!-- Presentacion de la pagina -->
+
+    <section class="page-banner">
+
+        <div class="page-banner-inner">
+
+            <h1>Platos tradicionales</h1>
+
+            <p>
+                Conoce algunos platos representativos de la gastronomia
+                tradicional de Corea del Sur.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- Contenido principal -->
+
+    <main id="contenido">
+
+        
+        <p id="welcome-message" class="welcome-message" aria-live="polite"></p>
+<!-- Tarjetas de los platos -->
+
+        <section>
+
+            <h2 class="section-title">
+                Sabores tradicionales
+            </h2>
+
+
+            <div class="dish-tools"><label for="dish-search">Buscar platos</label><input id="dish-search" class="dish-search" type="search" placeholder="Escribe el nombre de un plato o ingrediente..." autocomplete="off"><p class="no-results" hidden>No hay platos que coincidan con tu búsqueda.</p></div>
+            <div class="grid dish-grid">
+
+
+                <!-- Bibimbap -->
+
+                <article class="card">
+
+                    <span class="food-icon" aria-hidden="true">🍚</span>
+                    <img class="card-image" src="../imagenes/bibimbap.jpg" alt="Plato tradicional coreano de bibimbap">
+
+                    <h3>Bibimbap</h3>
+
+                    <p>
+                        Plato preparado con arroz, verduras, carne
+                        y otros ingredientes que se mezclan antes de comer.
+                    </p>
+                    <details class="ingredients"><summary>Ver ingredientes</summary><p>Arroz, verduras, carne y huevo.</p></details>
+
+                </article>
+
+
+                <!-- Kimchi -->
+
+                <article class="card">
+
+                    <span class="food-icon" aria-hidden="true">🥬</span>
+                    <img class="card-image" src="../imagenes/kimchi.jpg" alt="Preparación tradicional coreana de kimchi">
+
+                    <h3>Kimchi</h3>
+
+                    <p>
+                        Preparacion tradicional de vegetales fermentados,
+                        especialmente conocida por su sabor caracteristico.
+                    </p>
+                    <details class="ingredients"><summary>Ver ingredientes</summary><p>Vegetales fermentados, comúnmente col china y condimentos.</p></details>
+
+                </article>
+
+
+                <!-- Bulgogi -->
+
+                <article class="card">
+
+                    <span class="food-icon" aria-hidden="true">🥩</span>
+                    <img class="card-image" src="../imagenes/bulgogi.jpg" alt="Plato coreano de carne marinada llamado bulgogi">
+
+                    <h3>Bulgogi</h3>
+
+                    <p>
+                        Carne marinada que tradicionalmente se prepara
+                        a la parrilla o sobre una superficie caliente.
+                    </p>
+                    <details class="ingredients"><summary>Ver ingredientes</summary><p>Carne de res en láminas marinada, a menudo con salsa de soya, ajo y sésamo.</p></details>
+
+                </article>
+
+
+                <!-- Tteokbokki -->
+
+                <article class="card">
+
+                    <span class="food-icon" aria-hidden="true">🍲</span>
+                    <img class="card-image" src="../imagenes/tteokbokki.jpg" alt="Plato coreano de pasteles de arroz con salsa picante y dulce">
+
+                    <h3>Tteokbokki</h3>
+
+                    <p>
+                        Preparación a base de pasteles de arroz cocinados
+                        con una salsa de sabor picante y dulce.
+                    </p>
+                    <details class="ingredients"><summary>Ver ingredientes</summary><p>Pasteles de arroz, salsa a base de gochujang y, opcionalmente, pastel de pescado.</p></details>
+
+                </article>
+
+
+                <!-- Japchae -->
+                <article class="card">
+                    <span class="food-icon" aria-hidden="true">🍜</span>
+                    <img class="card-image" src="../imagenes/japchae.jpg" alt="Japchae coreano de fideos de batata salteados con verduras">
+                    <h3>Japchae</h3>
+                    <p>Fideos de batata salteados con verduras y, en algunas versiones, carne. Es un plato de sabor ligeramente dulce y salado.</p>
+                    <details class="ingredients"><summary>Ver ingredientes</summary><p>Fideos de batata, zanahoria, espinaca, cebolla, salsa de soya, aceite de sésamo y, opcionalmente, carne.</p></details>
+                </article>
+
+                <!-- Mandu -->
+                <article class="card">
+                    <span class="food-icon" aria-hidden="true">🥟</span>
+                    <img class="card-image" src="../imagenes/mandu.jpg" alt="Mandu, empanadillas coreanas rellenas">
+                    <h3>Mandu</h3>
+                    <p>Empanadillas coreanas que pueden cocinarse al vapor, hervidas o doradas en una sartén.</p>
+                    <details class="ingredients"><summary>Ver ingredientes</summary><p>Masa de harina, carne de cerdo o res, tofu, repollo, cebollín, ajo y jengibre.</p></details>
+                </article>
+
+                <!-- Samgyeopsal -->
+                <article class="card">
+                    <span class="food-icon" aria-hidden="true">🥓</span>
+                    <img class="card-image" src="../imagenes/samgyeopsal.jpg" alt="Samgyeopsal, panceta de cerdo coreana a la parrilla">
+                    <h3>Samgyeopsal</h3>
+                    <p>Panceta de cerdo asada a la parrilla y acompañada habitualmente de vegetales y salsas.</p>
+                    <details class="ingredients"><summary>Ver ingredientes</summary><p>Panceta de cerdo, hojas de lechuga, ajo, cebollín y salsas para acompañar.</p></details>
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- Tabla informativa -->
+
+        <section>
+
+            <h2 class="section-title">
+                Resumen de algunos platos
+            </h2>
+
+            <table>
+
+                <thead>
+
+                    <tr>
+                        <th scope="col">Plato</th>
+                        <th scope="col">Ingrediente principal</th>
+                        <th scope="col">Característica</th>
+                    </tr>
+
+                </thead>
+
+
+                <tbody>
+
+                    <tr>
+                        <td>Bibimbap</td>
+                        <td>Arroz</td>
+                        <td>Mezcla de ingredientes</td>
+                    </tr>
+
+                    <tr>
+                        <td>Kimchi</td>
+                        <td>Vegetales</td>
+                        <td>Fermentado</td>
+                    </tr>
+
+                    <tr>
+                        <td>Bulgogi</td>
+                        <td>Carne</td>
+                        <td>Marinado y cocinado</td>
+                    </tr>
+
+                    <tr>
+                        <td>Tteokbokki</td>
+                        <td>Pasteles de arroz</td>
+                        <td>Salsa picante y dulce</td>
+                    </tr>
+                    <tr><td>Japchae</td><td>Fideos de batata</td><td>Salteado ligeramente dulce</td></tr>
+                    <tr><td>Mandu</td><td>Masa rellena</td><td>Al vapor, hervido o dorado</td></tr>
+                    <tr><td>Samgyeopsal</td><td>Panceta de cerdo</td><td>Asado a la parrilla</td></tr>
+
+                </tbody>
+
+            </table>
+
+        </section>
+
+
+        <!-- Enlace para volver al inicio -->
+
+       <div>
+
+    <a class="button" href="../index.html">
+        Volver al inicio
+    </a>
+
+</div>
+    </main>
+
+
+    <!-- Pie de pagina -->
+
+    <footer>
+
+        <div class="footer-inner">
+
+            <p>
+                Sabores de Corea - Proyecto de Programación Web
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <script src="../js/script.js" defer></script>
+</body>
+
+</html>

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Flavors of Korea</title>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Skip to main content</a>
+  <header>
+  <div class="navbar">
+    <div class="logo">Flavors of Korea</div>
+    <nav aria-label="Main navigation">
+      <ul>
+        <li><a href="index-en.html">Home</a></li>
+        <li class="dropdown">
+          <button class="dropdown-toggle" type="button" aria-expanded="false" aria-controls="explore-menu">Explore <span aria-hidden="true">▾</span></button>
+          <ul class="dropdown-menu" id="explore-menu">
+            <li><a href="Paginas/platos-en.html">Traditional dishes</a></li>
+            <li><a href="Paginas/regiones-en.html">Flavors and regions</a></li>
+          </ul>
+        </li>
+        <li class="language language-switch"><a href="index.html"  lang="es" aria-label="Ver en español">ES</a><span aria-hidden="true">|</span><a href="index-en.html" aria-current="page" lang="en" aria-label="View in English">EN</a></li>
+      <li class="theme-control"><button class="theme-toggle" type="button" aria-pressed="false">◐ <span>Light / dark mode</span></button></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+  <section class="hero">
+    <div class="hero-inner">
+      <h1>Flavors of Korea</h1>
+      <h2>A journey through the flavors of South Korea</h2>
+      <p>Discover the traditional gastronomy of South Korea and learn about the flavors, ingredients and preparations that make its cuisine special.</p>
+      <p>Korean food combines tradition, a variety of ingredients and different cooking methods. On this site, you can learn about traditional dishes and discover the relationship between gastronomy and the country's regions.</p>
+    </div>
+  </section>
+  <main id="contenido">
+    <p id="welcome-message" class="welcome-message" aria-live="polite"></p>
+    <section class="slider-section" aria-label="Featured Korean dishes">
+      <h2 class="section-title">Discover Korean cuisine</h2>
+      <div class="slider" aria-roledescription="carousel">
+        <article class="slide"><img src="imagenes/bibimbap.jpg" alt="Traditional Korean bibimbap"><h3>Bibimbap</h3></article>
+        <article class="slide" hidden><img src="imagenes/kimchi.jpg" alt="Korean kimchi"><h3>Kimchi</h3></article>
+        <article class="slide" hidden><img src="imagenes/bulgogi.jpg" alt="Korean bulgogi"><h3>Bulgogi</h3></article>
+        <article class="slide" hidden><img src="imagenes/tteokbokki.jpg" alt="Korean tteokbokki"><h3>Tteokbokki</h3></article>
+        <div class="slider-controls">
+          <button class="slider-prev" type="button" aria-label="Previous image">Previous</button>
+          <span class="slider-status" aria-live="polite">Image 1 of 4</span>
+          <button class="slider-next" type="button" aria-label="Next image">Next</button>
+        </div>
+      </div>
+    </section>
+    <section>
+      <h2 class="section-title">Welcome to Flavors of Korea</h2>
+      <p>This site was created to present some elements of South Korea's traditional gastronomy in a simple and visual way.</p>
+      <p>You can start by learning about traditional dishes and then explore the flavors associated with different regions of the country.</p>
+    </section>
+  </main>
+  <footer><div class="footer-inner"><p>Flavors of Korea - Web Programming Project</p><p>Content in Spanish and English</p></div></footer>
+  <script src="js/script.js" defer></script>
+</body>
+</html>

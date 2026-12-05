@@ -1,0 +1,439 @@
+
+/* Colores principales de la pagina */
+
+:root{
+  --azul:#1f4e79;
+  --rojo:#c62828;
+  --crema:#fffaf2;
+  --gris:#333;
+  --blanco:#fff;
+  --borde:#e5ddd2;
+}
+
+/* Ajuste general de los elementos */
+
+*{
+  box-sizing:border-box;
+}
+
+html{
+  scroll-behavior:smooth;
+  scroll-padding-top:1rem;
+}
+
+body{
+  margin:0;
+  font-family:Arial, Helvetica, sans-serif;
+  color:var(--gris);
+  background:var(--crema);
+  line-height:1.6;
+}
+
+/* Encabezado */
+
+header{
+  background:var(--blanco);
+  border-bottom:4px solid var(--azul);
+  position:sticky;
+  top:0;
+  z-index:10;
+}
+
+/* Barra de navegacion */
+
+.navbar{
+  max-width:1100px;
+  margin:auto;
+  padding:1rem 1.25rem;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:1rem;
+}
+
+/* Nombre del sitio */
+
+.logo{
+  font-weight:800;
+  color:var(--azul);
+  font-size:1.2rem;
+}
+
+/* Menu */
+
+nav ul{
+  list-style:none;
+  display:flex;
+  flex-wrap:wrap;
+  gap:.75rem;
+  padding:0;
+  margin:0;
+}
+
+/* Enlaces del menu */
+
+nav a{
+  color:var(--gris);
+  text-decoration:none;
+  font-weight:700;
+  padding:.45rem .65rem;
+  border-radius:6px;
+}
+
+/* Efecto al pasar el mouse */
+
+nav a:hover,
+nav a:focus{
+  background:#eaf2f8;
+  outline:2px solid var(--azul);
+}
+
+/* Foco visible para teclado */
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible{
+  outline:3px solid var(--rojo);
+  outline-offset:3px;
+}
+
+/* Selector de idioma */
+
+.language{
+  display:flex;
+  align-items:center;
+  gap:.3rem;
+}
+
+.language a{
+  padding:.3rem .4rem;
+}
+
+.language span{
+  color:#999;
+}
+
+.active-language{
+  color:var(--rojo) !important;
+  font-weight:800;
+}
+
+/* Seccion principal */
+
+.hero{
+  background:linear-gradient(135deg,#eef5fb,#fff1f1);
+  padding:5rem 1.25rem;
+}
+
+/* Contenido de la seccion principal */
+
+.hero-inner{
+  max-width:1100px;
+  margin:auto;
+}
+
+/* Titulo principal */
+
+.hero h1{
+  font-size:clamp(2rem,5vw,4rem);
+  margin:.2rem 0;
+  color:var(--azul);
+}
+
+/* Texto de la seccion principal */
+
+.hero p{
+  max-width:720px;
+  font-size:1.1rem;
+}
+
+/* Botones */
+
+.button{
+  display:inline-block;
+  background:var(--rojo);
+  color:white;
+  text-decoration:none;
+  padding:.75rem 1rem;
+  border-radius:8px;
+  font-weight:700;
+  margin-top:.75rem;
+}
+
+/* Contenido principal */
+
+main{
+  max-width:1100px;
+  margin:auto;
+  padding:2.5rem 1.25rem;
+}
+
+/* Titulos de las secciones */
+
+.section-title{
+  color:var(--azul);
+  margin-top:0;
+}
+
+/* Distribucion de las tarjetas */
+
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));
+  gap:1.25rem;
+}
+
+/* Tarjetas */
+
+.card{
+  min-width:0;
+  background:white;
+  border:1px solid var(--borde);
+  border-radius:12px;
+  padding:1.25rem;
+  box-shadow:0 3px 12px rgba(0,0,0,.06);
+}
+
+/* Titulos de las tarjetas */
+
+.card h3{
+  color:var(--rojo);
+  margin-top:0;
+}
+
+/* Iconos de comida */
+
+.food-icon{
+  font-size:3rem;
+  display:block;
+  margin-bottom:.5rem;
+}
+
+/* Imagenes de las tarjetas */
+
+.card-image{
+  width:100%;
+  max-width:100%;
+  height:140px;
+  object-fit:cover;
+  border-radius:10px;
+  margin-bottom:1rem;
+  display:block;
+}
+
+/* Banner de las paginas internas */
+
+.page-banner{
+  background:#edf4fa;
+  padding:2.5rem 1.25rem;
+}
+
+/* Contenido del banner */
+
+.page-banner-inner{
+  max-width:1100px;
+  margin:auto;
+}
+
+/* Tabla */
+
+table{
+  width:100%;
+  border-collapse:collapse;
+  background:white;
+}
+
+/* Celdas de la tabla */
+
+th,
+td{
+  border:1px solid var(--borde);
+  padding:.75rem;
+  text-align:left;
+}
+
+/* Encabezados de la tabla */
+
+th{
+  background:#edf4fa;
+  color:var(--azul);
+}
+
+/* Pie de pagina */
+
+footer{
+  background:#173b5c;
+  color:white;
+  padding:2rem 1.25rem;
+  margin-top:2rem;
+}
+
+/* Contenido del pie de pagina */
+
+footer .footer-inner{
+  max-width:1100px;
+  margin:auto;
+}
+
+/* Enlace para accesibilidad */
+
+.skip-link{
+  position:absolute;
+  left:-9999px;
+  top:auto;
+}
+
+/* Muestra el enlace al usar el teclado */
+
+.skip-link:focus{
+  left:1rem;
+  top:1rem;
+  background:white;
+  color:var(--azul);
+  padding:.75rem 1rem;
+  border:2px solid var(--azul);
+  border-radius:6px;
+  z-index:100;
+}
+
+/* Adaptacion para celulares */
+
+@media(max-width:700px){
+
+  .navbar{
+    align-items:flex-start;
+    flex-direction:column;
+  }
+
+  nav ul{
+    flex-direction:column;
+    gap:.5rem;
+  }
+
+  .hero{
+    padding:3rem 1.25rem;
+  }
+
+  .card-image{
+    height:120px;
+  }
+
+  main{
+    padding:2rem 1rem;
+  }
+
+  /* Permite consultar la tabla en pantallas estrechas */
+
+  table{
+    display:block;
+    max-width:100%;
+    overflow-x:auto;
+  }
+}
+
+/* Ajustes para celulares muy estrechos */
+
+@media(max-width:380px){
+
+  .navbar{
+    padding:.75rem;
+  }
+
+  .hero,
+  .page-banner{
+    padding:2rem 1rem;
+  }
+
+  .card{
+    padding:1rem;
+  }
+
+  .button{
+    max-width:100%;
+    white-space:normal;
+  }
+}
+
+/* Respeta la preferencia de reducir movimiento */
+
+@media(prefers-reduced-motion:reduce){
+
+  html{
+    scroll-behavior:auto;
+  }
+}
+
+
+/* Menu desplegable interactivo */
+.dropdown{position:relative}
+.dropdown-toggle{
+  border:0;background:transparent;color:var(--gris);font:inherit;
+  font-weight:700;padding:.45rem .65rem;border-radius:6px;cursor:pointer
+}
+.dropdown-toggle:hover,.dropdown-toggle:focus-visible{background:#eaf2f8}
+.dropdown-menu{
+  display:none;position:absolute;top:100%;left:0;min-width:220px;
+  padding:.5rem;margin:.25rem 0 0;background:#fff;border:1px solid var(--borde);
+  border-radius:8px;box-shadow:0 5px 18px rgba(0,0,0,.12);z-index:20
+}
+.dropdown.is-open .dropdown-menu{display:block}
+.dropdown-menu li{display:block}
+.dropdown-menu a{display:block;white-space:normal}
+.welcome-message{
+  padding:1rem 1.2rem;background:#edf4fa;border-left:4px solid var(--rojo);
+  border-radius:6px;color:var(--azul);font-weight:700
+}
+
+/* Slider de imagenes */
+.slider-section{margin:2rem 0}
+.slider{max-width:760px;margin:1rem auto;padding:1rem;background:#fff;
+  border:1px solid var(--borde);border-radius:12px;box-shadow:0 3px 12px rgba(0,0,0,.06)}
+.slide{text-align:center}
+.slide img{display:block;width:100%;max-height:360px;object-fit:cover;border-radius:8px}
+.slide h3{color:var(--rojo);margin:.75rem 0}
+.slider-controls{display:flex;align-items:center;justify-content:center;gap:1rem;flex-wrap:wrap;margin-top:1rem}
+.slider-controls button{background:var(--azul);color:#fff;border:0;border-radius:6px;padding:.65rem 1rem;font-weight:700;cursor:pointer}
+.slider-controls button:hover{background:#173b5c}
+@media(max-width:380px){
+  .dropdown-menu{position:static;min-width:0;box-shadow:none}
+  .slider{padding:.6rem}
+  .slider-controls{gap:.5rem}
+}
+
+
+/* ===== Mejoras interactivas Fase 4 ===== */
+:root{color-scheme:light;--surface:#fff;--surface-soft:#edf4fa;--text:var(--gris);--shadow:0 8px 24px rgba(0,0,0,.08)}
+body{color:var(--text);transition:background-color .25s,color .25s}
+.card,table{background:var(--surface)}
+.dropdown{position:relative}
+.dropdown-toggle,.theme-toggle{border:0;background:transparent;color:var(--text);font:inherit;font-weight:700;padding:.55rem .75rem;border-radius:8px;cursor:pointer}
+.dropdown-toggle:hover,.theme-toggle:hover{background:var(--surface-soft)}
+.dropdown-menu{display:none;position:absolute;top:100%;left:0;min-width:220px;padding:.55rem!important;background:var(--surface);border:1px solid var(--borde);border-radius:10px;box-shadow:var(--shadow);z-index:30;flex-direction:column!important;gap:.2rem!important}
+.dropdown.is-open .dropdown-menu{display:flex}
+.dropdown-menu a{display:block;padding:.65rem .8rem;white-space:nowrap}
+.language-switch a[aria-current="page"]{background:var(--surface-soft);color:var(--rojo)}
+.theme-control{display:flex;align-items:center}
+.dish-tools{max-width:680px;margin:1.25rem 0 1.5rem;padding:1rem;background:var(--surface);border:1px solid var(--borde);border-radius:12px}
+.dish-tools label{display:block;font-weight:700;color:var(--azul);margin-bottom:.4rem}
+.dish-search{width:100%;padding:.85rem 1rem;border:1px solid #9aa8b5;border-radius:8px;background:var(--surface);color:var(--text);font:inherit}
+.search-help{font-size:.9rem;margin:.45rem 0 0;color:var(--text)}
+.no-results{font-weight:700;color:var(--rojo)}
+.ingredients{margin-top:.85rem;border-top:1px solid var(--borde);padding-top:.65rem}
+.ingredients summary{cursor:pointer;color:var(--azul);font-weight:700;padding:.35rem 0}
+.ingredients p{margin:.5rem 0 0}
+body.dark-theme{--crema:#171c24;--gris:#edf1f5;--blanco:#222a35;--borde:#3c4653;--surface:#222a35;--surface-soft:#303b49;--text:#edf1f5;background:#171c24;color:#edf1f5}
+body.dark-theme header{background:#222a35;border-color:#6d9bc4}
+body.dark-theme .logo,body.dark-theme .section-title,body.dark-theme .dish-tools label,body.dark-theme .ingredients summary{color:#a9d1f5}
+body.dark-theme .hero{background:linear-gradient(135deg,#26384a,#392c35)}
+body.dark-theme .hero h1{color:#b8d9f5}
+body.dark-theme .page-banner{background:#26384a}
+body.dark-theme nav a{color:#edf1f5}
+body.dark-theme nav a:hover,body.dark-theme nav a:focus{background:#303b49}
+body.dark-theme .button{color:#fff}
+body.dark-theme th{background:#303b49}
+body.dark-theme .dropdown-menu{background:#222a35}
+@media(max-width:650px){.navbar{align-items:flex-start;flex-direction:column}.navbar nav,.navbar nav>ul{width:100%}.navbar nav>ul{align-items:stretch;gap:.35rem}.navbar nav>ul>li{display:flex;align-items:center}.dropdown-menu{position:static;box-shadow:none;margin-top:.35rem}.dropdown.is-open{display:block}.dropdown.is-open .dropdown-menu{display:flex}.theme-control{margin-left:auto}.language-switch{margin-left:auto}}
+@media(max-width:380px){.navbar{padding:.7rem}.logo{font-size:1.05rem}nav a,.dropdown-toggle,.theme-toggle{padding:.45rem;font-size:.9rem}.card{padding:.9rem}.dish-tools{padding:.75rem}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}

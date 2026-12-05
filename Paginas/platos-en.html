@@ -1,0 +1,286 @@
+
+<!DOCTYPE html>
+<!-- Indicates that we are using HTML5 -->
+
+<html lang="en">
+
+<head>
+    <!-- Page information -->
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Traditional Dishes - Flavors of Korea</title>
+
+    <!-- Connects this page with our CSS file -->
+    <link rel="stylesheet" href="../css/estilos.css">
+</head>
+
+<body>
+
+    <!-- Accessibility link -->
+
+    <a class="skip-link" href="#contenido">
+        Skip to main content
+    </a>
+
+
+    <!-- Header -->
+
+    <header>
+  <div class="navbar">
+    <div class="logo">Flavors of Korea</div>
+    <nav aria-label="Main navigation">
+      <ul>
+        <li><a href="../index-en.html">Home</a></li>
+        <li class="dropdown">
+          <button class="dropdown-toggle" type="button" aria-expanded="false" aria-controls="explore-menu">Explore <span aria-hidden="true">▾</span></button>
+          <ul class="dropdown-menu" id="explore-menu">
+            <li><a href="platos-en.html">Traditional dishes</a></li>
+            <li><a href="regiones-en.html">Flavors and regions</a></li>
+          </ul>
+        </li>
+        <li class="language language-switch"><a href="../Paginas/platos.html"  lang="es" aria-label="Ver en español">ES</a><span aria-hidden="true">|</span><a href="../Paginas/platos-en.html" aria-current="page" lang="en" aria-label="View in English">EN</a></li>
+      <li class="theme-control"><button class="theme-toggle" type="button" aria-pressed="false">◐ <span>Light / dark mode</span></button></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+
+    <!-- Page presentation -->
+
+    <section class="page-banner">
+
+        <div class="page-banner-inner">
+
+            <h1>Traditional Dishes</h1>
+
+            <p>
+                Discover some representative dishes of traditional
+                South Korean cuisine.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- Main content -->
+
+    <main id="contenido">
+
+
+        
+        <p id="welcome-message" class="welcome-message" aria-live="polite"></p>
+<!-- Dish cards -->
+
+        <section>
+
+            <h2 class="section-title">
+                Traditional flavors
+            </h2>
+
+
+            <div class="dish-tools"><label for="dish-search">Search dishes</label><input id="dish-search" class="dish-search" type="search" placeholder="Type a dish name or ingredient..." autocomplete="off"><p class="no-results" hidden>No dishes match your search.</p></div>
+            <div class="grid dish-grid">
+
+
+                <!-- Bibimbap -->
+
+                <article class="card">
+
+                    <span class="food-icon" aria-hidden="true">🍚</span>
+                    <img class="card-image" src="../imagenes/bibimbap.jpg" alt="Traditional Korean bibimbap dish">
+
+                    <h3>Bibimbap</h3>
+
+                    <p>
+                        A dish prepared with rice, vegetables, meat
+                        and other ingredients that are mixed before eating.
+                    </p>
+                    <details class="ingredients"><summary>View ingredients</summary><p>Rice, vegetables, beef and egg.</p></details>
+
+                </article>
+
+
+                <!-- Kimchi -->
+
+                <article class="card">
+
+                    <span class="food-icon" aria-hidden="true">🥬</span>
+                    <img class="card-image" src="../imagenes/kimchi.jpg" alt="Traditional Korean kimchi preparation">
+
+                    <h3>Kimchi</h3>
+
+                    <p>
+                        A traditional preparation of fermented vegetables,
+                        especially known for its characteristic flavor.
+                    </p>
+                    <details class="ingredients"><summary>View ingredients</summary><p>Fermented vegetables, commonly napa cabbage and seasonings.</p></details>
+
+                </article>
+
+
+                <!-- Bulgogi -->
+
+                <article class="card">
+
+                    <span class="food-icon" aria-hidden="true">🥩</span>
+                    <img class="card-image" src="../imagenes/bulgogi.jpg" alt="Korean marinated beef dish called bulgogi">
+
+                    <h3>Bulgogi</h3>
+
+                    <p>
+                        Marinated meat that is traditionally prepared
+                        on a grill or hot cooking surface.
+                    </p>
+                    <details class="ingredients"><summary>View ingredients</summary><p>Thinly sliced marinated beef, often with soy sauce, garlic and sesame.</p></details>
+
+                </article>
+
+
+                <!-- Tteokbokki -->
+
+                <article class="card">
+
+                    <span class="food-icon" aria-hidden="true">🍲</span>
+                    <img class="card-image" src="../imagenes/tteokbokki.jpg" alt="Korean rice cakes served with a sweet and spicy sauce">
+
+                    <h3>Tteokbokki</h3>
+
+                    <p>
+                        A preparation made with rice cakes cooked
+                        in a spicy and sweet sauce.
+                    </p>
+                    <details class="ingredients"><summary>View ingredients</summary><p>Rice cakes, gochujang-based sauce and optional fish cakes.</p></details>
+
+                </article>
+
+
+                <!-- Japchae -->
+                <article class="card">
+                    <span class="food-icon" aria-hidden="true">🍜</span>
+                    <img class="card-image" src="../imagenes/japchae.jpg" alt="Korean japchae sweet potato noodles stir-fried with vegetables">
+                    <h3>Japchae</h3>
+                    <p>Sweet potato glass noodles stir-fried with vegetables and sometimes meat. It has a mildly sweet and savory flavor.</p>
+                    <details class="ingredients"><summary>View ingredients</summary><p>Sweet potato noodles, carrot, spinach, onion, soy sauce, sesame oil and optional meat.</p></details>
+                </article>
+
+                <!-- Mandu -->
+                <article class="card">
+                    <span class="food-icon" aria-hidden="true">🥟</span>
+                    <img class="card-image" src="../imagenes/mandu.jpg" alt="Mandu, Korean filled dumplings">
+                    <h3>Mandu</h3>
+                    <p>Korean dumplings that can be steamed, boiled or pan-fried until golden.</p>
+                    <details class="ingredients"><summary>View ingredients</summary><p>Wheat dough, pork or beef, tofu, cabbage, scallions, garlic and ginger.</p></details>
+                </article>
+
+                <!-- Samgyeopsal -->
+                <article class="card">
+                    <span class="food-icon" aria-hidden="true">🥓</span>
+                    <img class="card-image" src="../imagenes/samgyeopsal.jpg" alt="Samgyeopsal, Korean grilled pork belly">
+                    <h3>Samgyeopsal</h3>
+                    <p>Grilled pork belly, commonly served with vegetables and dipping sauces.</p>
+                    <details class="ingredients"><summary>View ingredients</summary><p>Pork belly, lettuce leaves, garlic, scallions and dipping sauces.</p></details>
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- Information table -->
+
+        <section>
+
+            <h2 class="section-title">
+                Summary of some dishes
+            </h2>
+
+            <table>
+
+                <thead>
+
+                    <tr>
+
+                        <th scope="col">Dish</th>
+
+                        <th scope="col">Main ingredient</th>
+
+                        <th scope="col">Characteristic</th>
+
+                    </tr>
+
+                </thead>
+
+
+                <tbody>
+
+                    <tr>
+                        <td>Bibimbap</td>
+                        <td>Rice</td>
+                        <td>Mixed ingredients</td>
+                    </tr>
+
+                    <tr>
+                        <td>Kimchi</td>
+                        <td>Vegetables</td>
+                        <td>Fermented</td>
+                    </tr>
+
+                    <tr>
+                        <td>Bulgogi</td>
+                        <td>Meat</td>
+                        <td>Marinated and cooked</td>
+                    </tr>
+
+                    <tr>
+                        <td>Tteokbokki</td>
+                        <td>Rice cakes</td>
+                        <td>Spicy and sweet sauce</td>
+                    </tr>
+                    <tr><td>Japchae</td><td>Sweet potato noodles</td><td>Mildly sweet stir-fry</td></tr>
+                    <tr><td>Mandu</td><td>Filled dumpling dough</td><td>Steamed, boiled or pan-fried</td></tr>
+                    <tr><td>Samgyeopsal</td><td>Pork belly</td><td>Grilled</td></tr>
+
+                </tbody>
+
+            </table>
+
+        </section>
+
+
+        <!-- Link to return to home -->
+
+        <div>
+
+    <a class="button" href="../index.html">
+        Volver al inicio
+    </a>
+
+</div>
+
+    </main>
+
+
+    <!-- Footer -->
+
+    <footer>
+
+        <div class="footer-inner">
+
+            <p>
+                Flavors of Korea - Web Programming Project
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <script src="../js/script.js" defer></script>
+</body>
+
+</html>

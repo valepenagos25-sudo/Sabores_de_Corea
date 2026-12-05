@@ -1,0 +1,208 @@
+
+<!DOCTYPE html>
+<!-- Indica que estamos usando HTML5 -->
+
+<html lang="es">
+
+<head>
+    <!-- Informacion de la pagina -->
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Sabores y regiones - Sabores de Corea</title>
+
+    <!-- Conecta esta pagina con nuestro archivo CSS -->
+    <link rel="stylesheet" href="../css/estilos.css">
+</head>
+
+<body>
+
+    <!-- Enlace de accesibilidad -->
+    <a class="skip-link" href="#contenido">
+        Saltar al contenido principal
+    </a>
+
+
+    <!-- Encabezado -->
+
+    <header>
+  <div class="navbar">
+    <div class="logo">Sabores de Corea</div>
+    <nav aria-label="Navegación principal">
+      <ul>
+        <li><a href="../index.html">Inicio</a></li>
+        <li class="dropdown">
+          <button class="dropdown-toggle" type="button" aria-expanded="false" aria-controls="explore-menu">Explorar <span aria-hidden="true">▾</span></button>
+          <ul class="dropdown-menu" id="explore-menu">
+            <li><a href="platos.html">Platos tradicionales</a></li>
+            <li><a href="regiones.html">Sabores y regiones</a></li>
+          </ul>
+        </li>
+        <li class="language language-switch"><a href="../Paginas/regiones.html" aria-current="page" lang="es" aria-label="Ver en español">ES</a><span aria-hidden="true">|</span><a href="../Paginas/regiones-en.html"  lang="en" aria-label="View in English">EN</a></li>
+      <li class="theme-control"><button class="theme-toggle" type="button" aria-pressed="false">◐ <span>Modo claro u oscuro</span></button></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+
+    <!-- Presentacion de la pagina -->
+
+    <section class="page-banner">
+
+        <div class="page-banner-inner">
+
+            <h1>Sabores y regiones</h1>
+
+            <p>
+                Conoce algunas regiones de Corea del Sur y su relacion
+                con la gastronomia tradicional.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- Contenido principal -->
+
+    <main id="contenido">
+
+        
+        <p id="welcome-message" class="welcome-message" aria-live="polite"></p>
+<!-- Regiones -->
+
+        <section>
+
+            <h2 class="section-title">
+                Regiones de Corea del Sur
+            </h2>
+
+
+            <div class="grid">
+
+
+                <!-- Seul -->
+
+                <article class="card">
+
+                    <span class="food-icon" aria-hidden="true">🏙️</span>
+                    <img class="card-image" src="../imagenes/seoul.jpg" alt="Ciudad de Seúl, Corea del Sur">
+
+                    <h3>Seul</h3>
+
+                    <p>
+                        Seúl es la capital y un centro donde conviven
+                        tradiciones culinarias antiguas con formas modernas
+                        de preparar y presentar la comida. También está
+                        relacionada con la cocina de la corte y con una gran
+                        variedad de restaurantes y comidas contemporáneas.
+
+                    </p>
+
+                </article>
+
+
+                <!-- Jeolla -->
+
+                <article class="card">
+
+                    <span class="food-icon" aria-hidden="true">🥙</span>
+                    <img class="card-image" src="../imagenes/jeolla.jpg" alt="Paisaje de la región de Jeolla, Corea del Sur">
+
+                    <h3>Jeolla</h3>
+
+                    <p>
+                        Jeolla, ubicada en el suroeste, cuenta con
+                        amplias zonas agrícolas y está cerca del Mar
+                        Amarillo y del Mar del Sur. Estas condiciones
+                        favorecieron una gastronomía con gran variedad
+                        de ingredientes y preparaciones. Jeonju, por ejemplo,
+                        es conocida por su bibimbap, mientras que Gwangju y
+                        otras zonas de Jeolla destacan por platos abundantes y variados.
+                    </p>
+
+                </article>
+
+
+                <!-- Gyeongsang -->
+
+                <article class="card">
+
+                    <span class="food-icon" aria-hidden="true">🥘</span>
+                    <img class="card-image" src="../imagenes/gyeongsang.jpg" alt="Paisaje de la región de Gyeongsang, Corea del Sur">
+
+                    <h3>Gyeongsang</h3>
+
+                    <p>
+                        La región de Gyeongsang tiene una gastronomía
+                        con sabores marcados y una importante variedad
+                        de preparaciones. Entre sus ejemplos regionales
+                        aparecen el Andong jjimdak de Andong y diferentes
+                        platos asociados a ciudades como Busan y Daegu.
+
+                    </p>
+
+                </article>
+
+
+                <!-- Jeju -->
+
+                <article class="card">
+
+                    <span class="food-icon" aria-hidden="true">🌊</span>
+                    <img class="card-image" src="../imagenes/jeju.jpg" alt="Paisaje de la isla de Jeju, Corea del Sur">
+
+                    <h3>Jeju</h3>
+
+                    <p>
+                        Jeju es una isla situada al sur de la península
+                        coreana. Su cocina está muy relacionada con los
+                        productos de la tierra y del mar. Entre sus especialidades
+                        se encuentran el cerdo negro de Jeju, diferentes pescados y
+                        mariscos, mandarinas y platos como la sopa de pez sable.
+
+                    </p>
+
+                </article>
+
+
+            </div>
+
+        </section>
+
+
+        <!-- Enlace para volver al inicio -->
+
+       <div>
+
+    <a class="button" href="../index.html">
+        Volver al inicio
+    </a>
+
+</div>
+
+    </main>
+
+
+    <!-- Pie de pagina -->
+
+    <footer>
+
+        <div class="footer-inner">
+
+            <p>
+                Sabores de Corea - Proyecto de Programacion Web
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <script src="../js/script.js" defer></script>
+</body>
+
+</html>

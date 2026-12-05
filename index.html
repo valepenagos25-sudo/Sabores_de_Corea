@@ -1,0 +1,159 @@
+
+<!DOCTYPE html>
+<!-- Indica que estamos usando HTML5 -->
+
+<html lang="es">
+
+<head>
+
+    <!-- Información de la página -->
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Sabores de Corea</title>
+
+    <!-- Conecta el HTML con el archivo CSS -->
+    <link rel="stylesheet" href="css/estilos.css">
+
+</head>
+
+<body>
+
+    <!-- Enlace de accesibilidad -->
+
+    <a class="skip-link" href="#contenido">
+        Saltar al contenido principal
+    </a>
+
+
+    <!-- Encabezado -->
+
+    <header>
+  <div class="navbar">
+    <div class="logo">Sabores de Corea</div>
+    <nav aria-label="Navegación principal">
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li class="dropdown">
+          <button class="dropdown-toggle" type="button" aria-expanded="false" aria-controls="explore-menu">Explorar <span aria-hidden="true">▾</span></button>
+          <ul class="dropdown-menu" id="explore-menu">
+            <li><a href="Paginas/platos.html">Platos tradicionales</a></li>
+            <li><a href="Paginas/regiones.html">Sabores y regiones</a></li>
+          </ul>
+        </li>
+        <li class="language language-switch"><a href="index.html" aria-current="page" lang="es" aria-label="Ver en español">ES</a><span aria-hidden="true">|</span><a href="index-en.html"  lang="en" aria-label="View in English">EN</a></li>
+      <li class="theme-control"><button class="theme-toggle" type="button" aria-pressed="false">◐ <span>Modo claro u oscuro</span></button></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+
+    <!-- Presentación principal -->
+
+    <section class="hero">
+
+        <div class="hero-inner">
+
+            <h1>Sabores de Corea</h1>
+
+            <h2>
+                Un recorrido por los sabores de Corea del Sur
+            </h2>
+
+            <p>
+                Descubre parte de la gastronomía tradicional de Corea
+                del Sur y conoce los sabores, ingredientes y preparaciones
+                que hacen especial a su cocina.
+            </p>
+
+            <p>
+                La comida coreana combina tradición, variedad de
+                ingredientes y diferentes formas de preparación.
+                En este sitio podrás conocer algunos de sus platos
+                tradicionales y descubrir la relación entre la
+                gastronomía y las regiones del país.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- Contenido principal -->
+
+    <main id="contenido">
+
+        
+        <p id="welcome-message" class="welcome-message" aria-live="polite"></p>
+
+        <section class="slider-section" aria-label="Platos coreanos destacados">
+            <h2 class="section-title">Descubre la gastronomía coreana</h2>
+            <div class="slider" aria-roledescription="carrusel">
+                <article class="slide">
+                    <img src="imagenes/bibimbap.jpg" alt="Plato tradicional coreano de bibimbap">
+                    <h3>Bibimbap</h3>
+                </article>
+                <article class="slide" hidden>
+                    <img src="imagenes/kimchi.jpg" alt="Preparación tradicional de kimchi">
+                    <h3>Kimchi</h3>
+                </article>
+                <article class="slide" hidden>
+                    <img src="imagenes/bulgogi.jpg" alt="Plato coreano de bulgogi">
+                    <h3>Bulgogi</h3>
+                </article>
+                <article class="slide" hidden>
+                    <img src="imagenes/tteokbokki.jpg" alt="Plato coreano de tteokbokki">
+                    <h3>Tteokbokki</h3>
+                </article>
+                <div class="slider-controls">
+                    <button class="slider-prev" type="button" aria-label="Imagen anterior">Anterior</button>
+                    <span class="slider-status" aria-live="polite">Imagen 1 de 4</span>
+                    <button class="slider-next" type="button" aria-label="Imagen siguiente">Siguiente</button>
+                </div>
+            </div>
+        </section>
+
+<section>
+
+            <h2 class="section-title">
+                Bienvenidos a Sabores de Corea
+            </h2>
+
+            <p>
+                Este sitio fue creado para presentar algunos elementos
+                de la gastronomía tradicional de Corea del Sur de una
+                manera sencilla y visual.
+            </p>
+
+            <p>
+                Puedes comenzar conociendo los platos tradicionales
+                y después explorar los sabores relacionados con
+                diferentes regiones del país.
+            </p>
+
+        </section>
+
+    </main>
+
+
+    <!-- Pie de página -->
+
+    <footer>
+
+        <div class="footer-inner">
+
+            <p>
+                Sabores de Corea - Proyecto de Programación Web
+            </p>
+
+        </div>
+
+    </footer>
+
+    <script src="js/script.js" defer></script>
+</body>
+
+</html>
